@@ -1,0 +1,75 @@
+/* Universal Selector */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Element Selectors */
+
+body{
+    background-color:#f2f2f2;
+}
+
+h1{
+    color:darkblue;
+    margin-bottom:10px;
+}
+
+h2{
+    color:rgb(74, 60, 199);
+    margin-bottom:10px;
+}
+
+h3{
+    color:black;
+    margin-top:10px;
+}
+
+p{
+    margin-top:5px;
+    margin-bottom:5px;
+}
+
+ul{
+    margin-left:20px;
+    margin-top:10px;
+}
+
+li{
+    margin-bottom:5px;
+}
+
+/* Class Selector */
+
+.section{
+    background-color:white;
+    padding:15px;
+    margin-top:15px;
+    border:1px solid gray;
+}
+
+/* ID Selectors */
+
+#resume{
+    width:800px;
+    margin:auto;
+    margin-top:20px;
+    margin-bottom:20px;
+    background:white;
+    padding:20px;
+}
+
+#header{
+    text-align:center;
+    padding:20px;
+    border:2px solid darkblue;
+}
+
+/* Grouping Selector */
+
+h1,h2,p{
+    letter-spacing:1px;
+}
